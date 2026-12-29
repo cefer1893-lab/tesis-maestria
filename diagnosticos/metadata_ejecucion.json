@@ -1,0 +1,53 @@
+{
+  "semilla": 123,
+  "python": "3.11.18",
+  "pandas": "3.1.1",
+  "numpy": "2.4.6",
+  "geopandas": "1.1.4",
+  "nivel_geografico_mapa": "sector",
+  "pca": {
+    "kmo_total": null,
+    "bartlett_chi2": null,
+    "bartlett_p": null,
+    "varianza_explicada_pc1": 0.6886372236959165,
+    "cargas_pc1": {
+      "tasa_def_agua": 0.4956401891658059,
+      "tasa_def_saneamiento": 0.531763269049668,
+      "tasa_def_electricidad": 0.44248587253376503,
+      "tasa_def_basura": 0.5251427245819246
+    },
+    "pesos_entropia": {
+      "tasa_def_agua": 0.22239941380442035,
+      "tasa_def_saneamiento": 0.22414455186254,
+      "tasa_def_electricidad": 0.2972161723385971,
+      "tasa_def_basura": 0.25623986199444254
+    },
+    "pesos_pca_normalizados": {
+      "tasa_def_agua": 0.2484372057287734,
+      "tasa_def_saneamiento": 0.26654372175558777,
+      "tasa_def_electricidad": 0.2217938660942042,
+      "tasa_def_basura": 0.26322520642143465
+    }
+  },
+  "k_seleccionado": 3,
+  "umbral_severo": 3,
+  "n_min_viviendas": 10,
+  "transformacion_cluster": "arcoseno",
+  "n_remuestreos_estabilidad": 100,
+  "criterios": {
+    "rho": 0.85,
+    "tau": 0.7,
+    "moran": 0.3,
+    "p": 0.05,
+    "silueta": 0.25,
+    "ari_mediano": 0.75,
+    "rho_validacion": 0.5
+  },
+  "diccionario_cargado": false,
+  "reglas_saneamiento_base_V11": [
+    1,
+    2,
+    3
+  ],
+  "ari_promedio_k_seleccionado": 0.779049731545388
+}

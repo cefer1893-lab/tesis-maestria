@@ -1,0 +1,14 @@
+﻿variable,codigo,etiqueta,adecuado_regla_base,adecuado_regla_estricta
+V09,1,(sin etiqueta: diccionario no cargado),True,True
+V09,2,(sin etiqueta: diccionario no cargado),True,True
+V10,1,(sin etiqueta: diccionario no cargado),True,True
+V10,2,(sin etiqueta: diccionario no cargado),True,True
+V11,1,(sin etiqueta: diccionario no cargado),True,True
+V11,2,(sin etiqueta: diccionario no cargado),True,False
+V11,3,(sin etiqueta: diccionario no cargado),True,False
+V12,1,(sin etiqueta: diccionario no cargado),True,True
+V13,1,(sin etiqueta: diccionario no cargado),True,True
+V13,2,(sin etiqueta: diccionario no cargado),True,True
+V13,3,(sin etiqueta: diccionario no cargado),True,True
+V14,1,(sin etiqueta: diccionario no cargado),True,True
+V14,2,(sin etiqueta: diccionario no cargado),True,True
