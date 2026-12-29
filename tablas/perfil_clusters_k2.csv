@@ -1,0 +1,3 @@
+﻿cluster_k2,n_sectores,pct_sectores,n_viviendas_universo,tasa_def_agua_pct,tasa_def_saneamiento_pct,tasa_def_electricidad_pct,tasa_def_basura_pct,tasa_severa_pct,servicio_dominante,servicios_criticos
+1.0,39676,74.2204,3954709,6.0369,3.5997,0.9522,2.6623,0.4411,electricidad,Sin sobre-representacion
+2.0,13781,25.7796,867413,70.5648,39.655,8.4819,52.0768,23.275,basura,"agua, saneamiento, electricidad, basura"

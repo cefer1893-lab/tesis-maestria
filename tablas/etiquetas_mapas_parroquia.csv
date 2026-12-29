@@ -1,0 +1,16 @@
+﻿etiqueta,n,variable,nivel,porcentaje
+Baja,521,prioridad,parroquia,50.0
+Media,262,prioridad,parroquia,25.14
+Alta,154,prioridad,parroquia,14.78
+Muy alta,105,prioridad,parroquia,10.08
+Agua,475,servicio_prioritario,parroquia,45.59
+Residuos,378,servicio_prioritario,parroquia,36.28
+Saneamiento,189,servicio_prioritario,parroquia,18.14
+Agua y Residuos,265,servicios_prioritarios_top2,parroquia,25.43
+Agua y Saneamiento,210,servicios_prioritarios_top2,parroquia,20.15
+Residuos y Agua,196,servicios_prioritarios_top2,parroquia,18.81
+Residuos y Saneamiento,180,servicios_prioritarios_top2,parroquia,17.27
+Saneamiento y Agua,97,servicios_prioritarios_top2,parroquia,9.31
+Saneamiento y Residuos,90,servicios_prioritarios_top2,parroquia,8.64
+Residuos y Electricidad,2,servicios_prioritarios_top2,parroquia,0.19
+Saneamiento y Electricidad,2,servicios_prioritarios_top2,parroquia,0.19

@@ -1,0 +1,2 @@
+figures/mapas_tesis/01_mapa_indice_privacion.pdf filter=lfs diff=lfs merge=lfs -text
+geodata/SAPT_Resultados.gpkg filter=lfs diff=lfs merge=lfs -text

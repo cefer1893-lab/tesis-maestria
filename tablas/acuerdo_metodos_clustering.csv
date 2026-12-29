@@ -1,0 +1,4 @@
+﻿k,metodo_1,metodo_2,ari
+3,MiniBatchKMeans,Ward,0.6821287195348094
+3,MiniBatchKMeans,GMM,0.39900567933011394
+3,Ward,GMM,0.4383773008694191

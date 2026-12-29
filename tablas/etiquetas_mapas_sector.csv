@@ -1,0 +1,37 @@
+﻿etiqueta,n,variable,nivel,porcentaje
+Baja,26729,prioridad,sector,50.0
+Media,13364,prioridad,sector,25.0
+Alta,8018,prioridad,sector,15.0
+Muy alta,5346,prioridad,sector,10.0
+Agua,23722,servicio_prioritario,sector,44.38
+Saneamiento,10188,servicio_prioritario,sector,19.06
+Residuos,9891,servicio_prioritario,sector,18.5
+Sin privacion,7569,servicio_prioritario,sector,14.16
+Electricidad,2087,servicio_prioritario,sector,3.9
+Agua y Saneamiento,11014,servicios_prioritarios_top2,sector,20.6
+Agua y Residuos,7928,servicios_prioritarios_top2,sector,14.83
+Sin privación,7569,servicios_prioritarios_top2,sector,14.16
+Saneamiento y Agua,4387,servicios_prioritarios_top2,sector,8.21
+Residuos y Agua,4276,servicios_prioritarios_top2,sector,8.0
+Residuos y Saneamiento,3550,servicios_prioritarios_top2,sector,6.64
+Saneamiento y Residuos,3092,servicios_prioritarios_top2,sector,5.78
+Agua,2772,servicios_prioritarios_top2,sector,5.19
+Agua y Electricidad,2008,servicios_prioritarios_top2,sector,3.76
+Residuos,1791,servicios_prioritarios_top2,sector,3.35
+Saneamiento,1567,servicios_prioritarios_top2,sector,2.93
+Saneamiento y Electricidad,1142,servicios_prioritarios_top2,sector,2.14
+Electricidad,1080,servicios_prioritarios_top2,sector,2.02
+Electricidad y Agua,479,servicios_prioritarios_top2,sector,0.9
+Electricidad y Residuos,314,servicios_prioritarios_top2,sector,0.59
+Residuos y Electricidad,274,servicios_prioritarios_top2,sector,0.51
+Electricidad y Saneamiento,214,servicios_prioritarios_top2,sector,0.4
+1.0,33200,cluster,sector,62.11
+2.0,13396,cluster,sector,25.06
+3.0,6861,cluster,sector,12.83
+Comportamiento intermedio,36667,perfil_priorizacion,sector,68.59
+Alta intensidad y alta magnitud,10134,perfil_priorizacion,sector,18.96
+Baja intensidad y alta magnitud,3160,perfil_priorizacion,sector,5.91
+Alta intensidad y baja magnitud,2642,perfil_priorizacion,sector,4.94
+Informacion insuficiente,854,perfil_priorizacion,sector,1.6
+False,52603,info_insuficiente,sector,98.4
+True,854,info_insuficiente,sector,1.6

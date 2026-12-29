@@ -1,0 +1,3 @@
+﻿indice,n_sectores,pct_varianza_entre_cantones,pct_varianza_entre_parroquias_dentro_de_canton,pct_varianza_entre_sectores_dentro_de_parroquia,icc_canton,icc_parroquia
+indice_equal_raw,53457,39.774095346165126,19.68723313201731,40.53867152181757,0.40522763846940724,0.592855301399186
+indice_pca_raw,53457,40.810380355650416,19.9845090568541,39.2051105874955,0.4157154043457028,0.6063876649780949
