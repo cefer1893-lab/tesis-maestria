@@ -1,0 +1,49 @@
+﻿nivel,variable_externa,indice,n,spearman,ic95_inf,ic95_sup,circular,cumple_rho_min
+sector,Hacinamiento (HAC),indice_equal_raw,53457,0.4522473743512189,0.44547799523428316,0.4589650465531556,False,False
+sector,Hacinamiento (HAC),indice_pca_raw,53457,0.4628511790181374,0.45616377235637506,0.46948631189395773,False,False
+sector,Hacinamiento (HAC),indice_entropy_raw,53457,0.4518257631658437,0.44505316465719214,0.45854667821173006,False,False
+sector,NBI hogares (incluye servicios: circular),indice_equal_raw,53457,0.9191790698808172,0.9178538369033157,0.9204838097912621,True,False
+sector,NBI hogares (incluye servicios: circular),indice_pca_raw,53457,0.916389921955511,0.915020979950826,0.9177377587275762,True,False
+sector,NBI hogares (incluye servicios: circular),indice_entropy_raw,53457,0.9180280719354168,0.9166847851876629,0.9193506122473696,True,False
+sector,Hogares sin internet fijo (H1004),indice_equal_raw,53457,0.7811078978677221,0.7777808335521901,0.7843911906746751,False,True
+sector,Hogares sin internet fijo (H1004),indice_pca_raw,53457,0.7920293774501102,0.7888486352534445,0.7951676919840506,False,True
+sector,Hogares sin internet fijo (H1004),indice_entropy_raw,53457,0.7825662522431169,0.7792586070930805,0.7858303006564811,False,True
+sector,Dificultad funcional (DFUNC),indice_equal_raw,53454,0.32947989686213963,0.32190152204311895,0.3370160542909524,False,False
+sector,Dificultad funcional (DFUNC),indice_pca_raw,53454,0.3329571385579666,0.32539812251054134,0.3404736018965881,False,False
+sector,Dificultad funcional (DFUNC),indice_entropy_raw,53454,0.33092088243720796,0.32335050490197903,0.3384489032056685,False,False
+sector,Analfabetismo (ANALF),indice_equal_raw,53457,0.6787100769790472,0.6741113848153002,0.6832561537765226,False,True
+sector,Analfabetismo (ANALF),indice_pca_raw,53457,0.6848800009560146,0.6803528046533615,0.6893549317492326,False,True
+sector,Analfabetismo (ANALF),indice_entropy_raw,53457,0.680262583724726,0.6756818198720776,0.6847908181378952,False,True
+sector,Analfabetismo digital (ANALF_DIG),indice_equal_raw,53457,0.7444450657344804,0.7406418883150302,0.7482005415872787,False,True
+sector,Analfabetismo digital (ANALF_DIG),indice_pca_raw,53457,0.7548475585223438,0.7511771096488103,0.7584713313800261,False,True
+sector,Analfabetismo digital (ANALF_DIG),indice_entropy_raw,53457,0.7460955525631979,0.7423133093970121,0.7498302522172401,False,True
+sector,Desocupacion (CONDACT1),indice_equal_raw,53392,0.15307969512146416,0.14478527701777524,0.16135260078327937,False,False
+sector,Desocupacion (CONDACT1),indice_pca_raw,53392,0.1620177323805239,0.15374660692143333,0.17026615498473424,False,False
+sector,Desocupacion (CONDACT1),indice_entropy_raw,53392,0.1527512668259989,0.1444560187497724,0.16102504640697365,False,False
+sector,NBI personas (incluye servicios: circular),indice_equal_raw,53457,0.9037303852329017,0.9021647512185604,0.9052722124938842,True,False
+sector,NBI personas (incluye servicios: circular),indice_pca_raw,53457,0.9018983992319389,0.9003045318513319,0.9034680793046875,True,False
+sector,NBI personas (incluye servicios: circular),indice_entropy_raw,53457,0.9025659399304528,0.9009823535064703,0.9041254774107642,True,False
+parroquia,Hacinamiento (HAC),indice_equal_raw,1042,0.5613726838723377,0.518312049067335,0.6015939903116629,False,True
+parroquia,Hacinamiento (HAC),indice_pca_raw,1042,0.5819262694401989,0.5402893204006952,0.6207206766786233,False,True
+parroquia,Hacinamiento (HAC),indice_entropy_raw,1042,0.5616818361088795,0.5186421945843234,0.6018820221971684,False,True
+parroquia,NBI hogares (incluye servicios: circular),indice_equal_raw,1042,0.8874998350665577,0.8738691982403012,0.8997362596855957,True,False
+parroquia,NBI hogares (incluye servicios: circular),indice_pca_raw,1042,0.8844614664408272,0.870487957328562,0.897010336325392,True,False
+parroquia,NBI hogares (incluye servicios: circular),indice_entropy_raw,1042,0.8844986533995028,0.8705293327713759,0.8970437049998504,True,False
+parroquia,Hogares sin internet fijo (H1004),indice_equal_raw,1042,0.7622841966034886,0.7356074250920085,0.7866002741027814,False,True
+parroquia,Hogares sin internet fijo (H1004),indice_pca_raw,1042,0.7819934643851324,0.7572237897060758,0.8045171047561678,False,True
+parroquia,Hogares sin internet fijo (H1004),indice_entropy_raw,1042,0.765085064549367,0.7386760008697774,0.7891489187459977,False,True
+parroquia,Dificultad funcional (DFUNC),indice_equal_raw,1042,0.17304130592545086,0.11350268109976963,0.2313415565987552,False,False
+parroquia,Dificultad funcional (DFUNC),indice_pca_raw,1042,0.16668365499432436,0.10703574131381616,0.22513604676120288,False,False
+parroquia,Dificultad funcional (DFUNC),indice_entropy_raw,1042,0.1780202453489282,0.1185707341195378,0.23619803792086017,False,False
+parroquia,Analfabetismo (ANALF),indice_equal_raw,1042,0.5163887649788361,0.47040987244053356,0.5595714585209371,False,True
+parroquia,Analfabetismo (ANALF),indice_pca_raw,1042,0.5285451598612041,0.4833282295469486,0.5709495081834772,False,True
+parroquia,Analfabetismo (ANALF),indice_entropy_raw,1042,0.5188262488492609,0.47299855905026855,0.5618541815205179,False,True
+parroquia,Analfabetismo digital (ANALF_DIG),indice_equal_raw,1042,0.7570927863764967,0.7299227119720779,0.7818741677880926,False,True
+parroquia,Analfabetismo digital (ANALF_DIG),indice_pca_raw,1042,0.7821174947147961,0.7573599934088119,0.8046297256371387,False,True
+parroquia,Analfabetismo digital (ANALF_DIG),indice_entropy_raw,1042,0.7597248387296368,0.7328043999389235,0.7842706664118257,False,True
+parroquia,Desocupacion (CONDACT1),indice_equal_raw,1042,0.3891725933835511,0.3363917862305057,0.4395160575586653,False,False
+parroquia,Desocupacion (CONDACT1),indice_pca_raw,1042,0.4155012691076803,0.363953845686021,0.4645112289166268,False,False
+parroquia,Desocupacion (CONDACT1),indice_entropy_raw,1042,0.38922228026656186,0.3364437157046183,0.43956330142586403,False,False
+parroquia,NBI personas (incluye servicios: circular),indice_equal_raw,1042,0.8917015335501038,0.8785472215529658,0.9035043115818538,True,False
+parroquia,NBI personas (incluye servicios: circular),indice_pca_raw,1042,0.8895179293722006,0.876115758479728,0.901546299327896,True,False
+parroquia,NBI personas (incluye servicios: circular),indice_entropy_raw,1042,0.8886474193825039,0.8751466277512804,0.9007655858624805,True,False
